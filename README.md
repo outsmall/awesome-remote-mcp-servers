@@ -3778,6 +3778,10 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Vespper](https://www.vespper.com/) `https://mcp.vespper.com/mcp`
   [![Vespper MCP connector](https://glama.ai/mcp/connectors/com.vespper.mcp/vespper-docx-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.vespper.mcp/vespper-docx-mcp)
   🔐 - Reads .docx files as HTML and writes edits back as native Word tracked changes.
+- [Xiaochu Compliance](https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck) `https://xiaochucompliance.com/mcp/combined`
+  [![Xiaochu Compliance MCP connector](https://glama.ai/mcp/connectors/io.github.outsmall/gpsr/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.outsmall/gpsr)
+  🔓 - Check GPSR listing and label gaps, EU legal sources, Safety Gate alerts, document checklists and representative fee estimates.
+
 - [Zitierfest](https://zitierfest.de) `https://mcp.zitierfest.de/mcp`
   [![Zitierfest MCP connector](https://glama.ai/mcp/connectors/de.zitierfest/zitierfest/badges/score.svg)](https://glama.ai/mcp/connectors/de.zitierfest/zitierfest)
   🔐 - German statutes verbatim (federal, 16 states, EU), federal court decisions with paragraph numbers, legal fees.
